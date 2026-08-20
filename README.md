@@ -1,4 +1,4 @@
-# Resume Analyzer (MERN)
+# HireLens-AI (MERN)
 
 Upload a resume PDF + a job description → get an AI-scored, structured breakdown
 (skills match, experience/education/projects fit, strengths, weaknesses, suggestions).
