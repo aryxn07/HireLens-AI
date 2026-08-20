@@ -1,5 +1,6 @@
 import { useState } from "react";
 import UploadForm from "./components/UploadForm.jsx";
+import Navbar from "./components/Navbar.jsx";
 import ResultsDashboard from "./components/ResultsDashboard.jsx";
 import { analyzeResume } from "./api.js";
 
@@ -32,15 +33,19 @@ export default function App() {
   }
 
   return (
-    <div className="py-5 px-3">
+    <div>
+      <Navbar />
+
       {error && (
-        <div className="alert alert-danger mx-auto mb-4" style={{ maxWidth: 640 }}>
+        <div className="alert alert-danger mx-auto mt-4 mb-0" style={{ maxWidth: 640 }}>
           {error}
         </div>
       )}
 
       {analysis ? (
-        <ResultsDashboard analysis={analysis} onReset={handleReset} />
+        <div className="py-5 px-3">
+          <ResultsDashboard analysis={analysis} onReset={handleReset} />
+        </div>
       ) : (
         <UploadForm onSubmit={handleSubmit} loading={loading} />
       )}

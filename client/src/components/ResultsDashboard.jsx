@@ -1,4 +1,3 @@
-// small helper component just for the score bars, avoids repeating the same jsx 5 times
 function ScoreBar({ label, score }) {
   return (
     <div className="mb-3">
@@ -27,20 +26,24 @@ export default function ResultsDashboard({ analysis, onReset }) {
 
   return (
     <div className="mx-auto" style={{ maxWidth: 760 }}>
-      {/* overall score */}
+      {/* overall score - round circle like the resume checker sites do it */}
       <div className="ra-card p-4 p-md-5 text-center mb-4">
-        <div className="text-muted text-uppercase small mb-1" style={{ letterSpacing: "0.08em" }}>
-          Overall Score
+        <div className="text-muted text-uppercase small mb-3" style={{ letterSpacing: "0.08em" }}>
+          Resume Score
         </div>
-        <div className="ra-display display-3 fw-bold" style={{ color: "var(--ra-accent)" }}>
-          {overallScore}
-          <span className="fs-4 text-muted">/100</span>
+        <div className="ra-score-circle">
+          <div>
+            <div className="fs-2 fw-bold" style={{ color: "var(--ra-green-dark)" }}>
+              {overallScore}
+            </div>
+            <div className="text-muted small">/ 100</div>
+          </div>
         </div>
       </div>
 
       {/* skills */}
       <div className="ra-card p-4 p-md-5 mb-4">
-        <h2 className="ra-display h5 mb-3">Skills Match</h2>
+        <h2 className="h5 mb-3">Skills Match</h2>
         <ScoreBar label="Skills" score={skills.score} />
 
         <div className="row g-3 mt-1">
@@ -71,7 +74,7 @@ export default function ResultsDashboard({ analysis, onReset }) {
 
       {/* category breakdown */}
       <div className="ra-card p-4 p-md-5 mb-4">
-        <h2 className="ra-display h5 mb-3">Category Breakdown</h2>
+        <h2 className="h5 mb-3">Category Breakdown</h2>
         <ScoreBar label="Experience" score={experience.score} />
         <ScoreBar label="Education" score={education.score} />
         <ScoreBar label="Projects" score={projects.score} />
@@ -82,7 +85,7 @@ export default function ResultsDashboard({ analysis, onReset }) {
       <div className="row g-4 mb-4">
         <div className="col-md-6">
           <div className="ra-card p-4 h-100">
-            <h3 className="ra-display h6 mb-3">Strengths</h3>
+            <h3 className="h6 mb-3">Strengths</h3>
             <ul className="ps-3 mb-0">
               {strengths.map((item, index) => (
                 <li key={index} className="mb-2">{item}</li>
@@ -92,7 +95,7 @@ export default function ResultsDashboard({ analysis, onReset }) {
         </div>
         <div className="col-md-6">
           <div className="ra-card p-4 h-100">
-            <h3 className="ra-display h6 mb-3">Areas to Improve</h3>
+            <h3 className="h6 mb-3">Areas to Improve</h3>
             <ul className="ps-3 mb-0">
               {weaknesses.map((item, index) => (
                 <li key={index} className="mb-2">{item}</li>
@@ -104,7 +107,7 @@ export default function ResultsDashboard({ analysis, onReset }) {
 
       {/* suggestions */}
       <div className="ra-card p-4 p-md-5 mb-4">
-        <h3 className="ra-display h6 mb-3">Suggestions</h3>
+        <h3 className="h6 mb-3">Suggestions</h3>
         <ul className="ps-3 mb-0">
           {suggestions.map((item, index) => (
             <li key={index} className="mb-2">{item}</li>
@@ -114,11 +117,11 @@ export default function ResultsDashboard({ analysis, onReset }) {
 
       {/* summary */}
       <div className="ra-card p-4 p-md-5 mb-4">
-        <h3 className="ra-display h6 mb-3">Summary</h3>
+        <h3 className="h6 mb-3">Summary</h3>
         <p className="mb-0">{summary}</p>
       </div>
 
-      <button className="btn btn-outline-secondary w-100 mb-5" onClick={onReset}>
+      <button className="btn ra-btn-green w-100 mb-5 py-2" onClick={onReset}>
         Analyze Another Resume
       </button>
     </div>
