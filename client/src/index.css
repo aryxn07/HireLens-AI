@@ -1,0 +1,60 @@
+:root {
+  --ra-ink: #14171c;
+  --ra-paper: #f6f5f1;
+  --ra-accent: #3d5a80;
+  --ra-accent-2: #ee6c4d;
+  --ra-line: #dcdad2;
+  --ra-font-display: "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+  --ra-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--ra-paper);
+  color: var(--ra-ink);
+  font-family: var(--ra-font-body);
+}
+
+.ra-display {
+  font-family: var(--ra-font-display);
+  letter-spacing: -0.01em;
+}
+
+.ra-card {
+  background: #fff;
+  border: 1px solid var(--ra-line);
+  border-radius: 4px;
+}
+
+.ra-progress-track {
+  height: 10px;
+  background: var(--ra-line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.ra-progress-fill {
+  height: 100%;
+  background: var(--ra-accent);
+  transition: width 0.6s ease;
+}
+
+.ra-score-ring {
+  width: 140px;
+  height: 140px;
+}
+
+.ra-badge-match {
+  background: #e7efe9;
+  color: #2f6b46;
+  border: 1px solid #bcd9c6;
+}
+
+.ra-badge-missing {
+  background: #fbe9e6;
+  color: #a8402c;
+  border: 1px solid #f0c3b8;
+}
+
+.ra-divider {
+  border-top: 1px solid var(--ra-line);
+}
