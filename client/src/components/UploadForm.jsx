@@ -42,7 +42,7 @@ export default function UploadForm({ onSubmit, loading }) {
           {/* left side - the actual form */}
           <div className="col-lg-6">
             <h1 className="ra-headline mb-3">Is your resume good enough?</h1>
-            <p className="text-muted mb-4" style={{ fontSize: "18px" }}>
+            <p className="text-muted mb-4" style={{ fontSize: "18px"}}>
               Upload your resume and a job description and get an AI-scored
               breakdown of skills matched, missing skills, and how to improve it.
             </p>

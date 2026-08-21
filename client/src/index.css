@@ -49,7 +49,7 @@ body {
 
 /* the dropzone box */
 .ra-dropzone {
-  border: 2px dashed #b9c3bf;
+  border: 2px dashed #787e7c;
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.6);
   padding: 30px;
@@ -125,6 +125,14 @@ body {
   background: #fbe9e6;
   color: #a8402c;
   border: 1px solid #f0c3b8;
+}
+
+.ra-badge-match,
+.ra-badge-missing {
+  white-space: normal;
+  text-align: left;
+  word-break: break-word;
+  max-width: 100%;
 }
 
 /* the big round score circle at the top of the results page */

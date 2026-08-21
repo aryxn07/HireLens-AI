@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <div>
-      <Navbar />
+     <Navbar onResumeClick={handleReset} />
 
       {error && (
         <div className="alert alert-danger mx-auto mt-4 mb-0" style={{ maxWidth: 640 }}>
