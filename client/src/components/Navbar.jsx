@@ -17,7 +17,7 @@ export default function Navbar({ onResumeClick }) {
         </div>
 
         <div className="ms-auto d-flex gap-2">
-          <button className="btn btn-outline-secondary">Sign In</button>
+          <button className="btn btn-outline-secondary sign-in">Sign In</button>
           <button className="btn ra-btn-green">Get Started</button>
         </div>
       </div>

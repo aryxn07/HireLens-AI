@@ -17,6 +17,11 @@ body {
   background: #245F73;
 }
 
+.sign-in{
+  color:#ffffff;
+  border-color: #ffffff;
+}
+
 .text-dark{
   color:#ffffff !important;
 }
