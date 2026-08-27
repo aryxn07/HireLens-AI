@@ -10,7 +10,6 @@ export default function UploadForm({ onSubmit, loading }) {
     setFile(e.target.files[0]);
   }
 
-  // basic drag and drop, nothing fancy
   function handleDrop(e) {
     e.preventDefault();
     setDragOver(false);
@@ -39,7 +38,6 @@ export default function UploadForm({ onSubmit, loading }) {
     <div className="ra-hero">
       <div className="container">
         <div className="row align-items-center g-5">
-          {/* left side - the actual form */}
           <div className="col-lg-6">
             <h1 className="ra-headline mb-3">Is your resume good enough?</h1>
             <p className="text-muted mb-4" style={{ fontSize: "18px"}}>
@@ -86,8 +84,7 @@ export default function UploadForm({ onSubmit, loading }) {
               </div>
             </form>
           </div>
-
-          {/* right side - just a fake preview, doesn't do anything, purely for looks */}
+          
           <div className="col-lg-6 d-none d-lg-block">
             <div className="ra-preview-card">
               <div className="d-flex justify-content-between mb-3">

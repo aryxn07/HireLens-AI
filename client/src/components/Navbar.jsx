@@ -1,5 +1,4 @@
-// just a static navbar, matches the layout we're copying
-// none of the nav links actually do anything yet, they're just for looks
+
 export default function Navbar({ onResumeClick }) {
   function handleResumeClick(e) {
     e.preventDefault();

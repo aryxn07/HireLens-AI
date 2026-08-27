@@ -4,7 +4,6 @@ import { analyzeResumeController, getAnalysisController } from "../controllers/r
 
 const router = Router();
 
-// storing the file in memory instead of on disk, we only need it for a quick parse
 const upload = multer({
   storage: multer.memoryStorage(),
   limits: { fileSize: 5 * 1024 * 1024 }, // 5mb max

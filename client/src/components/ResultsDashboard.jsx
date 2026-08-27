@@ -1,4 +1,3 @@
-// small helper component just for the score bars, avoids repeating the same jsx
 function ScoreBar({ label, score }) {
   return (
     <div className="mb-3">
@@ -27,7 +26,6 @@ export default function ResultsDashboard({ analysis, onReset }) {
 
   return (
     <div className="mx-auto" style={{ maxWidth: 1100 }}>
-      {/* TOP ROW - score block and summary block side by side, same height */}
       <div className="row g-4 mb-4">
         <div className="col-lg-6">
           <div className="ra-card p-4 text-center h-100 d-flex flex-column justify-content-center">
@@ -54,7 +52,6 @@ export default function ResultsDashboard({ analysis, onReset }) {
       </div>
 
       <div className="row g-4">
-        {/* LEFT HALF - skills matched, category breakdown */}
         <div className="col-lg-6">
           <div className="ra-card p-4 mb-4">
             <h2 className="h5 mb-3">Skills Matched</h2>
@@ -95,7 +92,6 @@ export default function ResultsDashboard({ analysis, onReset }) {
           </div>
         </div>
 
-        {/* RIGHT HALF - strengths, areas to improve, suggestions */}
         <div className="col-lg-6">
           <div className="ra-card p-4 mb-4">
             <h3 className="h6 mb-3">Strengths</h3>

@@ -16,14 +16,14 @@ dns.setServers(["8.8.8.8", "1.1.1.1"]);
 app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
 app.use(express.json());
 
-// simple health check, useful for testing if server is up
+
 app.get("/api/health", (req, res) => {
   res.json({ status: "ok" });
 });
 
 app.use("/api/resume", resumeRoutes);
 
-// basic error handler - catches things like multer errors (wrong file type, too big, etc)
+
 app.use((err, req, res, next) => {
   console.log("Something broke:", err.message);
   res.status(400).json({ error: err.message || "Something went wrong" });

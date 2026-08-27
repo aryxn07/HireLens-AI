@@ -1,6 +1,5 @@
 import mongoose from "mongoose";
 
-// stores the AI's analysis of a resume vs a job description
 const analysisSchema = new mongoose.Schema(
   {
     resumeId: { type: mongoose.Schema.Types.ObjectId, ref: "Resume", required: true },

@@ -1,7 +1,5 @@
 import { GoogleGenerativeAI, SchemaType } from "@google/generative-ai";
 
-// we build the gemini model only when we actually need it (not as soon as
-// this file loads) so it always has the API key ready by then
 let geminiModel = null;
 
 function getModel() {
@@ -15,7 +13,6 @@ function getModel() {
 
   const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
-  // this schema forces gemini to send back JSON in the exact shape we need
   const schema = {
     type: SchemaType.OBJECT,
     properties: {
@@ -85,7 +82,6 @@ For skills, list which required skills are matched and which are missing.
 Be honest and specific, don't just give generic praise.
 Return ONLY the JSON object, nothing else.`;
 
-// sends the resume + job description to gemini and gets back the analysis
 export async function analyzeResume(resumeText, jobDescription) {
   const fullPrompt =
     PROMPT +
@@ -104,7 +100,6 @@ export async function analyzeResume(resumeText, jobDescription) {
 
   const analysis = JSON.parse(responseText);
 
-  // quick sanity check that gemini actually gave us all 5 category scores
   const requiredFields = ["skills", "experience", "education", "projects", "relevance"];
   for (let i = 0; i < requiredFields.length; i++) {
     const field = requiredFields[i];
