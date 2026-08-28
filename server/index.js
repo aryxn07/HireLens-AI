@@ -1,5 +1,4 @@
-// keep this import at the very top so env vars are ready before
-// any other file (like aiAnalyzer.js) tries to read them
+
 import "dotenv/config";
 
 import express from "express";
