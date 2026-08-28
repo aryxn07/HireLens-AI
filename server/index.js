@@ -16,6 +16,10 @@ dns.setServers(["8.8.8.8", "1.1.1.1"]);
 app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
 app.use(express.json());
 
+app.use((req, res, next) => {
+  console.log("INCOMING:", req.method, req.originalUrl);
+  next();
+});
 
 app.get("/api/health", (req, res) => {
   res.json({ status: "ok" });
