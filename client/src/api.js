@@ -1,6 +1,8 @@
 import axios from "axios";
 
-const api = axios.create({ baseURL: "/api" });
+const baseURL = import.meta.env.VITE_API_URL || "/api";
+console.log("API baseURL is set to:", baseURL);
+const api = axios.create({ baseURL });
 
 export async function analyzeResume(file, jobDescription) {
   const formData = new FormData();
