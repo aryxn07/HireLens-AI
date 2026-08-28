@@ -6,6 +6,7 @@ import { calculateOverallScore } from "../utils/scoring.js";
 
 
 export async function analyzeResumeController(req, res) {
+  console.log("analyzeResumeController was called");
   try {
     const jobDescription = req.body.jobDescription;
     const file = req.file;
