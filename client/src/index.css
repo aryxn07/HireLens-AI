@@ -1,7 +1,7 @@
 :root {
   --ra-ink: #121111;
   --ra-green: #245F73;
-  --ra-green-dark:#245F73;
+  --ra-green-dark: #245F73;
   --ra-line: #e2e6e4;
   --ra-muted: #6b7570;
 }
@@ -17,13 +17,13 @@ body {
   background: #245F73;
 }
 
-.sign-in{
-  color:#ffffff;
+.sign-in {
+  color: #ffffff;
   border-color: #ffffff;
 }
 
-.text-dark{
-  color:#ffffff !important;
+.text-dark {
+  color: #ffffff !important;
 }
 
 .ra-logo {
@@ -147,4 +147,33 @@ body {
   align-items: center;
   justify-content: center;
   margin: 0 auto;
+}
+
+ra-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Smaller screens */
+@media (max-width: 991.98px) {
+  .ra-navbar {
+    padding: 1rem !important;
+  }
+
+  .ra-navbar .container-fluid {
+    justify-content: center;
+  }
+
+  .ra-logo {
+    margin: 0 !important;
+  }
+
+  .ra-navbar .ms-auto {
+    display: none !important;
+  }
+
+  .ra-hero {
+    padding: 25px 0 !important;
+    
+  }
 }
